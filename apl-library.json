@@ -1,20 +1,20 @@
 {
-  "name": "astral_yaml",
-  "package": "astral-yaml",
-  "version": "1.0.0",
-  "title": "مكتبة astral_yaml — مكتبة astral_yaml للغة APL للغة APL",
-  "description": "مكتبة astral_yaml للغة APL. كلمات عربية للغة APL تلف حزمة astral_yaml.",
-  "entry": "astral_yaml_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "astral-yaml"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "astral_yaml"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-astral_yaml"
+ "name": "astral_yaml",
+ "package": "astral-yaml",
+ "version": "1.0.0",
+ "title": "مكتبة astral_yaml للغة APL",
+ "description": "مكتبة astral_yaml للغة APL. كلمات عربية للغة APL تلف حزمة astral_yaml.",
+ "entry": "astral_yaml_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "astral-yaml"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "astral_yaml"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-astral_yaml"
 }
